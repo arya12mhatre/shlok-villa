@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shlok Villa — Two-Bedroom Holiday Stay in Sahan, Alibaug</title>
+<meta name="description" content="Shlok Villa is a two-bedroom holiday stay in Sahan, Alibaug, with a veranda swing, a covered terrace with hill views and home-cooked food. Rated 4.9 on Google.">
+<meta name="theme-color" content="#FAF6EC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shlok Villa — Two-Bedroom Holiday Stay in Sahan, Alibaug">
+<meta property="og:description" content="A two-bedroom holiday stay among the palms of Sahan, Alibaug. Veranda swing, hill-view terrace and home-cooked food.">
+<meta property="og:image" content="images/hero-exterior.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233F4730'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23FAF6EC'%3ES%3C/text%3E%3C/svg%3E">
+<!--FONT_PRELOAD-->
+<link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!--/FONT_PRELOAD-->
+<!--CSS-->
+<link rel="stylesheet" href="css/style.css">
+<!--/CSS-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Shlok Villa",
+  "description": "A two-bedroom holiday stay in Sahan, Alibaug.",
+  "telephone": "+91 99206 08060",
+  "numberOfRooms": 2,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Samira Complex, Alibag - Ramraj - Roha Road",
+    "addressLocality": "Sahan",
+    "addressRegion": "Maharashtra",
+    "postalCode": "402204",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 18.6315338, "longitude": 72.9274242 },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "16" },
+  "hasMap": "https://maps.app.goo.gl/Asica2ZAADUD9ZAu8"
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner wrap">
+    <a class="brand" href="#home" aria-label="Shlok Villa, home">
+      <span class="brand__name">Shlok Villa</span>
+      <span class="brand__place">Sahan · Alibaug</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#bedrooms">Bedrooms</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#location">Location</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book">Book Your Stay</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#bedrooms">Bedrooms</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#location">Location</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#book">Book Your Stay</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- ============ HOME ============ -->
+  <section class="hero" id="home" aria-label="Welcome">
+    <div class="hero__media" id="heroMedia"></div>
+    <div class="hero__panel" id="heroPanel"></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about__grid">
+      <div class="about__text reveal">
+        <p class="label">The villa</p>
+        <h2 id="aboutTitle">A two-bedroom stay in Sahan, Alibaug</h2>
+        <div id="aboutBody"></div>
+        <dl class="facts" id="aboutFacts"></dl>
+      </div>
+      <div class="about__media reveal" id="aboutMedia"></div>
+    </div>
+  </section>
+
+  <!-- ============ BEDROOMS ============ -->
+  <section class="bedrooms" id="bedrooms" aria-labelledby="bedroomsTitle">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">Where you will sleep</p>
+        <h2 id="bedroomsTitle">Two bedrooms</h2>
+        <p class="sec-head__lead">Each room is shown here exactly as it is.</p>
+      </header>
+      <div id="bedroomList"></div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">Photographs</p>
+        <h2 id="galleryTitle">Gallery</h2>
+        <p class="sec-head__lead">Select any photograph to view it full screen.</p>
+      </header>
+      <div class="gallery__rows" id="galleryRows"></div>
+    </div>
+  </section>
+
+  <!-- ============ FACILITIES ============ -->
+  <section class="facilities" id="facilities" aria-labelledby="facTitle">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">Outdoors and the table</p>
+        <h2 id="facTitle">Facilities</h2>
+        <p class="sec-head__lead" id="facLead"></p>
+      </header>
+      <div id="facilityBody"></div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION ============ -->
+  <section class="location" id="location" aria-labelledby="locTitle">
+    <div class="wrap">
+      <div class="loc__grid">
+        <div class="loc__text reveal">
+          <p class="label">Find the villa</p>
+          <h2 id="locTitle">Location</h2>
+          <address id="locAddress"></address>
+          <div class="btn-row" id="locButtons"></div>
+        </div>
+        <div class="loc__map reveal" id="locMap"></div>
+      </div>
+
+      <div class="dist reveal" id="distance"></div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews" aria-labelledby="revTitle">
+    <div class="wrap rev__grid">
+      <div class="rev__score reveal" id="revScore"></div>
+      <div class="rev__quotes reveal" id="revQuotes"></div>
+    </div>
+  </section>
+
+  <!-- ============ BOOK YOUR STAY ============ -->
+  <section class="book" id="book" aria-labelledby="bookTitle">
+    <div class="wrap book__grid">
+      <div class="book__text reveal">
+        <p class="label">Reservations</p>
+        <h2 id="bookTitle">Book Your Stay</h2>
+        <p id="bookIntro"></p>
+        <h3 class="book__sub">Rates &amp; Reservations</h3>
+        <p class="book__note" id="bookNote"></p>
+      </div>
+      <ul class="platforms reveal" id="platforms"></ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap contact__grid">
+      <div class="contact__text reveal">
+        <p class="label">Get in touch</p>
+        <h2 id="contactTitle">Contact</h2>
+        <div id="contactBody"></div>
+      </div>
+
+      <form class="enquiry reveal" id="enquiry" novalidate>
+        <h3 class="enquiry__title">Send an enquiry</h3>
+        <div class="field">
+          <label for="fName">Your name</label>
+          <input id="fName" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="fPhone">Contact number</label>
+          <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="fIn">Preferred check-in</label>
+            <input id="fIn" name="checkin" type="date">
+          </div>
+          <div class="field">
+            <label for="fOut">Preferred check-out</label>
+            <input id="fOut" name="checkout" type="date">
+          </div>
+        </div>
+        <div class="field">
+          <label for="fMsg">Message</label>
+          <textarea id="fMsg" name="message" rows="4"></textarea>
+        </div>
+        <p class="form__error" id="formError" role="alert" aria-live="assertive"></p>
+        <button class="btn btn--solid" type="submit">Send via WhatsApp</button>
+        <p class="form__note">This opens WhatsApp with your message ready to send. Nothing is submitted through this website.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <p class="footer__name">Shlok Villa</p>
+      <p class="footer__text" id="footAddress"></p>
+    </div>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#bedrooms">Bedrooms</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#location">Location</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book">Book Your Stay</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer__text" id="footPhone"></p>
+  </div>
+  <div class="wrap footer__base">
+    <p>&copy; <span id="year"></span> Shlok Villa, Sahan, Alibaug.</p>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Message Shlok Villa on WhatsApp (opens in a new tab)"></a>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photograph viewer" hidden>
+  <button class="lb__btn lb__close" id="lbClose" aria-label="Close viewer"></button>
+  <button class="lb__btn lb__prev" id="lbPrev" aria-label="Previous photograph"></button>
+  <figure class="lb__fig">
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb__btn lb__next" id="lbNext" aria-label="Next photograph"></button>
+  <p class="lb__count" id="lbCount" aria-live="polite"></p>
+</div>
+
+<noscript>
+  <p class="noscript">This website needs JavaScript to display its content. To reach Shlok Villa, call +91 99206 08060.</p>
+</noscript>
+
+<!--JS-->
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+<!--/JS-->
+</body>
+</html>
