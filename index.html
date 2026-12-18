@@ -40,7 +40,7 @@
   --max:1240px;
   --pad:clamp(1.25rem,4vw,2.5rem);
   --nav-h:72px;
-  --sec:clamp(4.5rem,9vw,8.5rem);
+  --sec:clamp(3.25rem,6vw,5.5rem);
   --ease:cubic-bezier(.22,.61,.36,1);
 }
 
@@ -76,7 +76,7 @@ section{padding:var(--sec) 0}
 .label::before{content:"";width:2rem;height:1px;background:currentColor}
 .lead{font-size:1.18rem;line-height:1.75}
 
-.sec-head{max-width:34rem;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.sec-head{max-width:34rem;margin-bottom:clamp(1.75rem,3.2vw,2.75rem)}
 .sec-head__lead{margin:1rem 0 0;color:var(--ink-soft)}
 
 /* ---------- buttons & links ---------- */
@@ -129,13 +129,13 @@ section{padding:var(--sec) 0}
 .hero__panel p:not(.label){color:var(--ink-soft);margin-bottom:0}
 
 /* ---------- about ---------- */
-.about{padding-top:clamp(3.5rem,7vw,6rem)}
+.about{padding-top:clamp(2.5rem,4.5vw,4rem)}
 .about__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:center}
 .about__text{grid-column:1/6}
-.about__text h2{margin-bottom:1.6rem}
+.about__text h2{margin-bottom:1.2rem}
 .about__text p{color:var(--ink-soft)}
 .about__text .lead{color:var(--ink)}
-.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 2.6rem;margin:2.2rem 0 0;padding-top:1.4rem;border-top:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 2.6rem;margin:1.7rem 0 0;padding-top:1.4rem;border-top:1px solid var(--line)}
 .facts dt{font-size:.68rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--olive)}
 .facts dd{margin:.35rem 0 0;font-family:var(--serif);font-size:1.3rem;line-height:1.2}
 .about__media{grid-column:7/13;position:relative;padding-bottom:clamp(3rem,13%,6.5rem)}
@@ -144,7 +144,7 @@ section{padding:var(--sec) 0}
 
 /* ---------- bedrooms ---------- */
 .bedrooms{background:var(--paper)}
-.bedroom{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:center;margin-top:clamp(3.5rem,7vw,6.5rem)}
+.bedroom{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:center;margin-top:clamp(2.5rem,5vw,4.5rem)}
 .bedroom:first-of-type{margin-top:0}
 .bedroom__text h3{margin-bottom:1.1rem}
 .bedroom__text p:not(.label){color:var(--ink-soft)}
@@ -171,27 +171,27 @@ section{padding:var(--sec) 0}
 .g-item:focus-visible{outline-offset:-4px;outline-color:#fff}
 
 /* ---------- facilities ---------- */
-.fac{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:start;margin-top:clamp(3rem,6vw,5.5rem)}
+.fac{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:start;margin-top:clamp(2.25rem,4vw,3.75rem)}
 .fac:first-of-type{margin-top:0}
 .fac figcaption h3{margin:1rem 0 .35rem}
 .fac figcaption p{margin:0;color:var(--ink-soft);font-size:1rem;max-width:30rem}
 .fac--a .fac__swing{grid-column:1/6}
-.fac--a .fac__terrace{grid-column:7/13;margin-top:clamp(2rem,7vw,6.5rem)}
+.fac--a .fac__terrace{grid-column:7/13;margin-top:clamp(1.5rem,4.5vw,4rem)}
 .fac__stack{position:relative}
 .fac__inset{position:absolute;left:-8%;bottom:-2.6rem;width:32%;height:auto;border:8px solid var(--ivory);background:var(--ivory)}
 .fac__terrace figcaption{padding-top:3.2rem}
 .fac--b .fac__left{grid-column:1/6}
-.fac--b .fac__copy{margin-bottom:2rem}
+.fac--b .fac__copy{margin-bottom:1.5rem}
 .fac--b .fac__copy p{color:var(--ink-soft);max-width:30rem}
 .fac--b .fac__copy h3{margin-bottom:.8rem}
 .fac--b .fac__pair{grid-column:7/13;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:start}
-.fac__dish--2{margin-top:3.5rem}
+.fac__dish--2{margin-top:2.5rem}
 
 /* ---------- location ---------- */
 .location{background:var(--paper)}
 .loc__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:center}
 .loc__text{grid-column:1/5}
-.loc__text h2{margin-bottom:1.5rem}
+.loc__text h2{margin-bottom:1.2rem}
 .loc__text address strong{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:500;margin-bottom:.2rem}
 .loc__text address span{display:block;color:var(--ink-soft)}
 .loc__text .addr__phone{margin-top:.7rem;color:var(--ink)}
@@ -202,8 +202,8 @@ section{padding:var(--sec) 0}
 .loc__fallback strong{font-family:var(--serif);font-size:1.6rem;font-weight:500}
 .loc__fallback span{color:var(--ink-soft);max-width:20rem;font-size:.95rem}
 
-.dist{margin-top:clamp(4rem,8vw,7rem)}
-.dist__head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:end;margin-bottom:2rem}
+.dist{margin-top:clamp(2.75rem,5vw,4.5rem)}
+.dist__head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:end;margin-bottom:1.5rem}
 .dist__head h3{grid-column:1/6}
 .dist__head p{grid-column:7/13;margin:0;color:var(--ink-soft);font-size:.95rem}
 .dist__cards{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(10.75rem,1fr);gap:1rem;margin:0;padding:0 0 1rem;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--olive) var(--sand-light)}
@@ -222,22 +222,21 @@ section{padding:var(--sec) 0}
 .reviews .label{color:var(--sand)}
 .rev__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:center}
 .rev__score{grid-column:1/5}
-.rev__num{display:flex;align-items:baseline;gap:.5rem;margin:0}
+.rev__num{display:flex;align-items:baseline;gap:.5rem;margin:0 0 1.5rem}
 .rev__num span{font-family:var(--serif);font-size:clamp(5rem,10vw,7.5rem);line-height:.9;font-weight:400}
 .rev__num small{font-family:var(--serif);font-size:1.7rem;color:var(--sand)}
-.rev__count{margin:.9rem 0 1.6rem;color:var(--sand)}
 .reviews .link{color:var(--ivory)}
 .rev__quotes{grid-column:6/13}
 blockquote{margin:0}
 blockquote p{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.8rem,3.1vw,2.6rem);line-height:1.22;margin:0 0 1rem}
 blockquote footer{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sand)}
-blockquote + blockquote{margin-top:2.6rem;padding-top:2.6rem;border-top:1px solid rgba(250,246,236,.22)}
+blockquote + blockquote{margin-top:2rem;padding-top:2rem;border-top:1px solid rgba(250,246,236,.22)}
 blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
 
 /* ---------- contact ---------- */
 .contact__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-items:start}
 .contact__text{grid-column:1/6}
-.contact__text h2{margin-bottom:1.6rem}
+.contact__text h2{margin-bottom:1.2rem}
 .contact__addr strong{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:500;margin-bottom:.2rem}
 .contact__addr span{display:block;color:var(--ink-soft);max-width:22rem}
 .contact__line{margin:1.2rem 0 0}
@@ -246,7 +245,7 @@ blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
 .contact__line a:hover{border-color:currentColor}
 
 .enquiry{grid-column:7/13;background:var(--paper);border:1px solid var(--line);padding:clamp(1.6rem,3vw,2.6rem)}
-.enquiry__title{margin-bottom:1.6rem}
+.enquiry__title{margin-bottom:1.3rem}
 .field{margin-bottom:1.5rem}
 .field-row{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
 .field label{display:block;font-size:.68rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin-bottom:.2rem}
@@ -258,7 +257,7 @@ blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
 .enquiry .btn{cursor:pointer}
 
 /* ---------- footer ---------- */
-.footer{background:var(--olive-deep);color:var(--ivory);padding:clamp(3.5rem,6vw,5rem) 0 0}
+.footer{background:var(--olive-deep);color:var(--ivory);padding:clamp(2.75rem,5vw,4rem) 0 0}
 .footer a{text-decoration:none}
 .footer__grid{display:grid;grid-template-columns:1.1fr 1.6fr auto;gap:2.5rem;align-items:start}
 .footer__name{font-family:var(--serif);font-size:1.8rem;margin:0 0 .4rem}
@@ -266,7 +265,7 @@ blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
 .footer__links{display:flex;flex-wrap:wrap;gap:.7rem 1.6rem}
 .footer__links a{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory)}
 .footer__links a:hover,.footer__text a:hover{color:var(--sand)}
-.footer__base{margin-top:3rem;padding-top:1.4rem;padding-bottom:1.6rem;border-top:1px solid rgba(250,246,236,.18);font-size:.82rem;color:var(--sand)}
+.footer__base{margin-top:2.25rem;padding-top:1.4rem;padding-bottom:1.6rem;border-top:1px solid rgba(250,246,236,.18);font-size:.82rem;color:var(--sand)}
 .footer__base p{margin:0}
 
 /* ---------- floating whatsapp ---------- */
@@ -311,7 +310,7 @@ blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
   .contact__text,.enquiry,
   .dist__head h3,.dist__head p{grid-column:1/-1;grid-row:auto}
 
-  .about__text{margin-bottom:3.5rem}
+  .about__text{margin-bottom:2.25rem}
   .about__media{margin-left:clamp(0rem,6vw,3rem)}
   .about__inset{left:-8%}
 
@@ -322,13 +321,13 @@ blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
   .loc__text{margin-bottom:2rem}
   .loc__map{margin-top:.5rem}
   .dist__head{row-gap:.6rem}
-  .rev__score{margin-bottom:3rem}
-  .enquiry{margin-top:3rem}
+  .rev__score{margin-bottom:2rem}
+  .enquiry{margin-top:2rem}
 
   .fac--a .fac__swing,.fac--a .fac__terrace,
   .fac--b .fac__left,.fac--b .fac__pair{grid-column:1/-1}
-  .fac--a .fac__terrace{margin-top:3rem}
-  .fac--b .fac__pair{margin-top:2.5rem}
+  .fac--a .fac__terrace{margin-top:2rem}
+  .fac--b .fac__pair{margin-top:1.75rem}
   .fac__inset{left:-3%}
 
   .footer__grid{grid-template-columns:1fr;gap:1.8rem}
@@ -338,7 +337,7 @@ blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
   .hero__media{height:60svh;min-height:360px}
   .hero__rating{bottom:4.2rem;right:var(--pad)}
   .hero__panel{position:relative;left:auto;bottom:auto;width:auto;margin:-3rem var(--pad) 0;padding:1.8rem 1.6rem 2rem}
-  .about{padding-top:3rem}
+  .about{padding-top:2.25rem}
 }
 
 @media (max-width:640px){
@@ -393,7 +392,7 @@ blockquote + blockquote p{font-size:clamp(1.5rem,2.3vw,2rem)}
     "addressCountry": "IN"
   },
   "geo": { "@type": "GeoCoordinates", "latitude": 18.6315338, "longitude": 72.9274242 },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "16" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5" },
   "hasMap": "https://maps.app.goo.gl/Asica2ZAADUD9ZAu8"
 }
 </script>
@@ -672,7 +671,7 @@ const SITE = {
   // ---------------------------------------------------------
   // GOOGLE RATING
   // ---------------------------------------------------------
-  rating: { value: "4.9", outOf: "5", count: 16 },
+  rating: { value: "4.9", outOf: "5" },
 
   // ---------------------------------------------------------
   // HERO
@@ -695,7 +694,7 @@ const SITE = {
     facts: [
       ["Bedrooms", "Two"],
       ["Location", "Sahan, Alibaug"],
-      ["Google rating", "4.9 from 16 reviews"]
+      ["Google rating", "4.9 out of 5"]
     ],
     main:  { src: __IMG["images/exterior-panorama.jpg"], w: 1360, h: 638,
              alt: "The villa behind a low stone wall, with coconut and banana plants in front and hills on the horizon",
@@ -917,7 +916,7 @@ const SITE = {
     $("#heroMedia").innerHTML =
       img(S.hero.image, { eager: true }).replace("<img ", '<img class="hero__img" ') +
       '<a class="hero__rating" href="' + esc(S.map.listingUrl) + '" target="_blank" rel="noopener">' +
-      "<strong>" + S.rating.value + "</strong> on Google · " + S.rating.count + " reviews" + NEW_TAB + "</a>";
+      "<strong>" + S.rating.value + "</strong> on Google" + NEW_TAB + "</a>";
 
     $("#heroPanel").innerHTML =
       '<p class="label">' + esc(S.place) + "</p>" +
@@ -1134,7 +1133,6 @@ const SITE = {
       '<h2 id="revTitle" class="sr">Guest reviews</h2>' +
       '<p class="label">Google rating</p>' +
       '<p class="rev__num"><span>' + S.rating.value + '</span><small>/ ' + S.rating.outOf + "</small></p>" +
-      '<p class="rev__count">Based on ' + S.rating.count + " reviews</p>" +
       '<a class="link" href="' + esc(S.map.listingUrl) + '" target="_blank" rel="noopener">Read all reviews on Google' + ICON.arrow + NEW_TAB + "</a>";
 
     $("#revQuotes").innerHTML = S.reviews.quotes.map(function (q) {
